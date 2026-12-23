@@ -269,5 +269,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0184-department-highest-salary](https://github.com/AkankshaT0/LeetcodeProblems/tree/master/0184-department-highest-salary) |
 | [0577-employee-bonus](https://github.com/AkankshaT0/LeetcodeProblems/tree/master/0577-employee-bonus) |
 | [0595-big-countries](https://github.com/AkankshaT0/LeetcodeProblems/tree/master/0595-big-countries) |
+| [1280-students-and-examinations](https://github.com/AkankshaT0/LeetcodeProblems/tree/master/1280-students-and-examinations) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/AkankshaT0/LeetcodeProblems/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 <!---LeetCode Topics End-->
