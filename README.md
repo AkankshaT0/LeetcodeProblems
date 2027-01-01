@@ -274,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/AkankshaT0/LeetcodeProblems/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1484-group-sold-products-by-the-date](https://github.com/AkankshaT0/LeetcodeProblems/tree/master/1484-group-sold-products-by-the-date) |
 | [1667-fix-names-in-a-table](https://github.com/AkankshaT0/LeetcodeProblems/tree/master/1667-fix-names-in-a-table) |
+| [1693-daily-leads-and-partners](https://github.com/AkankshaT0/LeetcodeProblems/tree/master/1693-daily-leads-and-partners) |
 | [1795-rearrange-products-table](https://github.com/AkankshaT0/LeetcodeProblems/tree/master/1795-rearrange-products-table) |
 | [1965-employees-with-missing-information](https://github.com/AkankshaT0/LeetcodeProblems/tree/master/1965-employees-with-missing-information) |
 <!---LeetCode Topics End-->
