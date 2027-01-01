@@ -272,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1158-market-analysis-i](https://github.com/AkankshaT0/LeetcodeProblems/tree/master/1158-market-analysis-i) |
 | [1280-students-and-examinations](https://github.com/AkankshaT0/LeetcodeProblems/tree/master/1280-students-and-examinations) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/AkankshaT0/LeetcodeProblems/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
+| [1484-group-sold-products-by-the-date](https://github.com/AkankshaT0/LeetcodeProblems/tree/master/1484-group-sold-products-by-the-date) |
 | [1667-fix-names-in-a-table](https://github.com/AkankshaT0/LeetcodeProblems/tree/master/1667-fix-names-in-a-table) |
 | [1795-rearrange-products-table](https://github.com/AkankshaT0/LeetcodeProblems/tree/master/1795-rearrange-products-table) |
 | [1965-employees-with-missing-information](https://github.com/AkankshaT0/LeetcodeProblems/tree/master/1965-employees-with-missing-information) |
